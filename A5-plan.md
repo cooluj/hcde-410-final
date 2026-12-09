@@ -7,9 +7,15 @@
 
 Seattle has more live shows on any given weekend than anyone can attend. Listeners currently choose through some mix of habit, social feeds, and venue calendars — none of which use the strongest signal available: their own listening history. This project builds a transparent scoring model that ranks upcoming Seattle concerts by how likely I am to attend them, based on my Spotify listening history, adjusted for venue distance and ticket price. Just as important, the project audits where that data fails — which artists, genres, and venue sizes the model cannot see — because a recommendation built on incomplete data quietly inherits those blind spots.
 
-## Background
+## Background / Related Work
 
-Streaming platforms already predict listening (e.g., Spotify's own recommendation systems), but they optimize for streams, not for physical attendance, and their models are opaque. Ticketing platforms list events but rank by date or popularity, not by personal listening. This project sits in the gap: a small, fully transparent, single-listener model whose every input and weight can be inspected, tested against a popularity-only baseline, and checked against ground truth (the shows I actually attended).
+The closest prior work to this project predicts whether an individual will attend a specific event. Nguyen, Karg, Valadkhani, and McDonald (2022) frame event attendance as an individual-level prediction problem and show that machine learning can predict it from a person's past behavior, using a "step-forward" approach that adds predictors in stages. That is the same shape as this project — the unit is one listener, and the question is whether their history says they will show up — except that their predictors come from general event-attendance data, while this project uses one listener's Spotify history as the entire signal. Their work establishes that attendance is predictable at the individual level; this project tests whether listening history alone carries enough of that signal.
+
+A second line of work recommends the concerts themselves rather than predicting attendance. Abel and Goddard (2023) build a live-concert performance recommender that ranks performances from a listener's ideal and "antithesis" setlist preferences — what they want to hear, and what they want to avoid. Their system treats taste as something that can be stated and then matched to a performance, while this project treats taste as something revealed in listening behavior: instead of asking which setlist a listener prefers, it infers preference from how often and how recently they actually played each artist. The two approaches are complementary — Abel and Goddard show that concert choice can be personalized at all, and this project asks whether revealed listening predicts the same choice without any stated preference.
+
+The third piece of the puzzle is location. In location-aware music recommendation, researchers have shown that adding a listener's geographic context — where they are, and where the music is — improves recommendations over content and collaborative filtering alone (Schedl et al., "Location-Aware Music Artist Recommendation," MMM 2014). That finding is the direct justification for RQ2: venue distance is not a footnote to listening, but a signal in its own right, and the plan tests it explicitly by comparing listening-only rankings against listening-plus-distance rankings. The difference from that work is that this project measures distance against a single fixed home point and reports whether the adjustment changes anything at all — if it does not, that is a finding, not a failure.
+
+Together, these three lines of work leave the gap this project sits in: attendance prediction has been shown to work at the individual level, concert recommendation has been shown to work from stated preferences, and location has been shown to improve music recommendation — but no prior work tests whether one listener's streaming history, made fully transparent and validated against the shows they actually attended, predicts their own concert attendance. That is what A5 through A7 do.
 
 ## Research Questions
 
@@ -58,3 +64,9 @@ I will compare three rankings — listening only, listening + distance, listenin
 ## Limitations (anticipated)
 
 Single listener (me), so findings describe one person's behavior, not listeners in general. Ticketmaster skews toward larger venues, which is itself part of RQ3. If the full Spotify export does not arrive before the analysis window closes, the API top-artists approximation is used and that substitution is stated in the report.
+
+## References
+
+- Nguyen, J. K., Karg, A., Valadkhani, A., & McDonald, H. (2022). Predicting individual event attendance with machine learning: A "step-forward" approach. *Applied Economics, 54*(27). https://doi.org/10.1080/00036846.2021.2003747
+- Abel, E., & Goddard, A. (2023). A live concert performance recommender system utilizing user ideal and antithesis ideal setlist preferences. In *Proceedings of the 2023 15th International Congress on Advanced Applied Informatics Winter (IIAI-AAI-Winter)* (pp. 330–335). IEEE. https://doi.org/10.1109/IIAI-AAI-Winter61682.2023.00067
+- Schedl, M., & Schnitzer, D. (2014). Location-aware music artist recommendation. In C. Gurrin et al. (Eds.), *MultiMedia Modeling (MMM 2014), Part II*, LNCS 8326 (pp. 205–213). Springer. https://doi.org/10.1007/978-3-319-04117-9_19
