@@ -1,0 +1,4 @@
+data/artists.csv
+data/tracks.csv
+__pycache__/
+.ipynb_checkpoints/
