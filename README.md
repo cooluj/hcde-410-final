@@ -67,6 +67,3 @@ Download the Kaggle Spotify dataset and place `artists.csv` in `data/`, then ope
 
 Single listener, eight attended artists, retrospective labels, and incomplete Seattle opportunity annotation. This is an audit of one listener’s signals, not a general attendance predictor.
 
-## Portfolio note
-
-This project sits beside Headliner, a separate HCDE 438 concert-discovery app. HCDE 410 is the data study; HCDE 438 is the product build. Together they explore the same problem from research and design-engineering sides: how streaming taste becomes a live-music recommendation worth trusting.
