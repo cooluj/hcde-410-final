@@ -7,7 +7,7 @@ FISHER,234,3.0,6.0,,,False,70.0,530529.0,"['australian house', 'house']",5,45.0
 Telescreens,212,,11.0,15.0,3.0,True,,,,6,
 Pritam,194,9.0,17.0,,,False,81.0,2572027.0,"['desi pop', 'filmi', 'indian instrumental', 'modern bollywood']",7,27.0
 Vishal-Shekhar,187,10.0,19.0,,,False,72.0,1675393.0,"['desi pop', 'filmi', 'modern bollywood', 'sufi']",8,41.0
-Travis Scott,172,6.0,,14.0,,False,94.0,16118616.0,"['rap', 'slap house']",9,3.0
+Travis Scott,172,6.0,,14.0,,True,94.0,16118616.0,"['rap', 'slap house']",9,3.0
 Wallows,142,,5.0,1.0,,True,78.0,1817134.0,"['indie pop', 'modern rock', 'pop', 'rock']",10,33.0
 Justice,141,4.0,,,,False,65.0,984923.0,"['alternative dance', 'dance-punk', 'electronica', 'filter house', 'new rave']",11,51.0
 The Strokes,130,,8.0,7.0,,False,80.0,3707942.0,"['alternative rock', 'garage rock', 'indie rock', 'modern rock', 'permanent wave', 'rock']",12,29.0
@@ -30,7 +30,7 @@ adore,53,,30.0,40.0,,False,,,,28,
 NIVEK FFORHS,52,,25.0,,,False,,,,29,
 Arijit Singh,50,,26.0,,,False,85.0,26249666.0,"['desi pop', 'filmi', 'modern bollywood']",30,18.0
 Mohit Chauhan,48,,27.0,,,False,72.0,2930071.0,"['desi pop', 'filmi', 'modern bollywood', 'sufi']",31,41.0
-Logic,48,,,3.0,,False,83.0,5302006.0,"['conscious hip hop', 'dmv rap', 'hip hop', 'pop rap', 'rap']",32,24.0
+Logic,48,,,3.0,,True,83.0,5302006.0,"['conscious hip hop', 'dmv rap', 'hip hop', 'pop rap', 'rap']",32,24.0
 Mckyyy,46,,,5.0,,False,,,,33,
 Benny Dayal,46,,28.0,,,False,68.0,1529294.0,"['desi pop', 'filmi', 'modern bollywood', 'sufi']",34,46.0
 plenka,44,,29.0,,,False,54.0,24911.0,[],35,55.0

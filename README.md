@@ -24,8 +24,8 @@ HCDE 410 final project: can a listener's Spotify top-artist affinity surface the
 Ticketmaster candidate shows, ticket price, and venue distance were cut from the tested model after developer access was not activated; they are discussed as limitations/future work in the notebook.
 
 ## Key findings
-- Affinity top 10 contains 3 attended artists; popularity top 10 contains 0.
+- Affinity top 10 contains 4 attended artists; popularity top 10 contains 1.
 - Personal vs. popular top 10 overlap is 1 artist.
 - Wrapped opportunity-adjusted precision@5 is 2/2.
 - Followed-artist rank surfaces Porch Light, Quarters, and Telescreens at #2-#4.
-- Three of six attended artists are missing from the existing Spotify artists dataset.
+- Three of eight attended artists are missing from the existing Spotify artists dataset.
